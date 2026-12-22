@@ -1,0 +1,38 @@
+{
+  "title": "Non-Existence of a Ziegler-Type Topological Spectrum for Uniform S-Purity (Lean 4)",
+  "description": "<p>This work resolves the third and final part of Problem 11.5 (p. 344) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). It asks whether there exists a topological space whose closed subsets correspond to the classes of R-modules closed under direct products, direct limits, and u-S-pure submodules.</p><p>We resolve the question negatively: over the Noetherian UFD R = ℤ[x, y] with non-zero-divisor multiplicative set S = {1, x, x², …}, the poset (L_uS(R), ⊆) of classes closed under isomorphism, arbitrary direct products, arbitrary direct limits, and u-S-pure submodules is not distributive (<code>not_distributive_USDefClass</code>). Defining u-S-definable classes A = {M : ∀ m, xm = 0 ⇔ ym = 0}, B = {M : xM = 0}, and C = {M : yM = 0}, we have A ∩ B = A ∩ C = K = {M : xM = yM = 0}. For the short exact sequence 0 → M₀ → B₀ ⊕ C₀ → Q₀ → 0 of x²-torsion quotients M₀ = R/(x², xy, y²), B₀ = R/(x, y²), C₀ = R/(y, x²), Q₀ = R/(x, y), the inclusion ι is u-S-pure (<code>iota_isUSPure</code>) though not Cohn-pure (<code>iota_not_equationally_pure</code>), forcing M₀ ∈ A ∩ (B ∨ C) ∖ K. Since every space's closed-subset lattice is distributive, no topological space in any universe is order-isomorphic or anti-isomorphic to L_uS(R) (<code>no_topological_spectrum_for_uS_purity</code>).</p><p>Verified in <code>USPuritySpectrum.lean</code> (1,839 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/us-purity-spectrum-p11-5-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "uniform S-purity",
+    "Ziegler spectrum",
+    "definable subcategories",
+    "distributive lattices",
+    "module theory",
+    "commutative algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2108.06851",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2602.13809",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

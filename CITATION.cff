@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Non-Existence of a Ziegler-Type Topological Spectrum for Uniform S-Purity (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/us-purity-spectrum-p11-5-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25543389"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25543389"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25543388"
+    description: "Zenodo concept DOI (all versions)"
